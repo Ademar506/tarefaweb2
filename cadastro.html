@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de sementes</title>
+    <style>
+        /* CSS INTERNO REPLICADO */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+        body { display: flex; flex-direction: column; min-height: 100vh; }
+        header { background-color: #2b1111; color: #e6a756; padding: 15px; display: flex; align-items: center; }
+        .logo { width: 100px; height: 100px; background: white; border-radius: 50%; margin-right: 15px; overflow: hidden; }
+        .container { display: flex; flex: 1; }
+        nav { background-color: #4a7c3c; width: 250px; padding: 20px; display: flex; flex-direction: column; gap: 10px; }
+        .btn { background: white; color: black; text-decoration: none; padding: 10px; border-radius: 20px; text-align: center; font-size: 14px; font-weight: bold; }
+        main { flex: 1; padding: 40px; }
+        
+        /* Estilos do Formulário */
+        .campo { margin-bottom: 15px; max-width: 500px; }
+        .campo label { display: block; font-weight: bold; margin-bottom: 5px; }
+        .campo input { width: 100%; padding: 10px; background-color: #d1d5db; border: none; border-radius: 4px; }
+        .acoes { background: none; border: none; color: #3498db; text-decoration: underline; font-size: 16px; cursor: pointer; margin-right: 15px; }
+        
+        footer { background-color: #632626; color: #e6a756; text-align: center; padding: 15px; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo"><img src="imagens/logo.png" alt="Logo" width="100%"></div>
+        <h1>Agricultura na serra da ibiapaba</h1>
+    </header>
+
+    <div class="container">
+        <nav>
+            <a href="index.html" class="btn">Home</a>
+            <a href="detalhes.html" class="btn">dentalhes</a>
+            <a href="cadastro.html" class="btn">cadastro de sementes</a>
+        </nav>
+        <main>
+            <h2 style="font-style: italic; margin-bottom: 25px; font-size: 30px;">Cadastro de sementes</h2>
+            <div class="campo"><label>nome:</label><input type="text"></div>
+            <div class="campo"><label>Data do Cadastro:</label><input type="text"></div>
+            <div class="campo"><label>Região:</label><input type="text"></div>
+            <div class="campo"><label>Nome Científico:</label><input type="text"></div>
+            <div style="margin-top:20px;">
+                <button class="acoes">cadastrar</button>
+                <button class="acoes">Alterar</button>
+                <button class="acoes">apagar</button>
+            </div>
+        </main>
+    </div>
+
+    <footer>@todos os direitos reservados</footer>
+</body>
+</html>

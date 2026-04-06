@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <style>
+        /* CSS INTERNO */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+        body { display: flex; flex-direction: column; min-height: 100vh; }
+
+        header { 
+            background-color: #2b1111; color: #e6a756; 
+            padding: 15px; display: flex; align-items: center; 
+        }
+        .logo { width: 100px; height: 100px; background: white; border-radius: 50%; margin-right: 15px; overflow: hidden; }
+        .logo img { width: 100%; height: 100%; object-fit: cover; }
+
+        .container { display: flex; flex: 1; }
+
+        nav { background-color: #4a7c3c; width: 250px; padding: 20px; display: flex; flex-direction: column; gap: 10px; }
+        .btn { 
+            background: white; color: black; text-decoration: none; 
+            padding: 10px; border-radius: 20px; text-align: center; font-size: 14px; font-weight: bold;
+        }
+
+        main { flex: 1; padding: 30px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+        .img-box { border: 4px solid #3498db; max-width: 100%; height: auto; }
+
+        footer { background-color: #632626; color: #e6a756; text-align: center; padding: 15px; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="imagens/logo.png" alt="Logo">    
+        </div>
+        <h1>Agricultura na serra da ibiapaba</h1>
+    </header>
+
+    <div class="container">
+        <nav>
+            <a href="index.html" class="btn">Home</a>
+            <a href="detalhes.html" class="btn">dentalhes</a>
+            <a href="cadastro.html" class="btn">cadastro de sementes</a>
+        </nav>
+        <main>
+            <img src="imagens/vegetal.jpg" class="img-box" alt="Vegetais">
+        </main>
+    </div>
+
+    <footer>@todos os direitos reservados</footer>
+</body>
+</html>
